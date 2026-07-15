@@ -1,0 +1,32 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+description = "Local Jarvis-style voice assistant project with Ollama, speech-to-text, wake word, and TTS building blocks."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "numpy>=2.5.1",
+    "ollama>=0.6.2",
+    "openwakeword>=0.4.0",
+    "piper-tts>=1.4.2",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "pywin32>=312",
+    "rich>=15.0.0",
+    "scipy>=1.18.0",
+    "sounddevice>=0.5.5",
+    "typer>=0.26.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.21",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
